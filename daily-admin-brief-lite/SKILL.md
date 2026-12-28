@@ -28,4 +28,4 @@ triggers:
 3. End with an Audit Footer confirming `External Writes/Payments=0`.
 
 ---
-*Want evening wrap-ups, automated invoice/receipt CSV extraction, 30/14/7/2-day renewal tracking, scheduled routines, and 6 adversarial safety tests? Upgrade to the full **GuardPack Daily Admin Brief Pack ($39)** or **Business 3-Pack Bundle ($99)**.*
+*Want evening wrap-ups, automated invoice/receipt CSV extraction, 30/14/7/2-day renewal tracking, scheduled routines, and 6 adversarial safety tests? Upgrade to the full **GuardPack Daily Admin Brief Pack ($39)** or **Complete GuardPack Bundle ($119)**.*

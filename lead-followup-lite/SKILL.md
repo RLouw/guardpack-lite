@@ -28,4 +28,4 @@ triggers:
 5. Output a clean table of scored leads, the Day-1 drafts, any `[SECURITY FLAG]` alerts, and an Audit Footer confirming `External Sends=0`.
 
 ---
-*Want multi-touch Day 1/3/7/14 sequences, objection coaching, local CSV CRM tracking, scheduled routines, and 6 guardrail tests? Upgrade to the full **GuardPack Lead Follow-Up Pack ($39)** or **Business 3-Pack Bundle ($99)**.*
+*Want multi-touch Day 1/3/7/14 sequences, objection coaching, local CSV CRM tracking, scheduled routines, and 6 guardrail tests? Upgrade to the full **GuardPack Lead Follow-Up Pack ($39)** or **Complete GuardPack Bundle ($119)**.*

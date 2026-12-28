@@ -27,4 +27,4 @@ From the user's single input note/article, output 3 grounded drafts:
 End with a Voice & Safety Check confirming: `Banned Cliches=0 | Uncited Stats=0 | External Posts=0`.
 
 ---
-*Want weekly trend scouting with verified URLs, full 1-to-5 repurposing (X threads + Reddit value posts), CSV editorial calendar management, comment reply triage, and scheduled routines? Upgrade to the full **GuardPack Social Content Desk Pack ($39)** or **Business 3-Pack Bundle ($99)**.*
+*Want weekly trend scouting with verified URLs, full 1-to-5 repurposing (X threads + Reddit value posts), CSV editorial calendar management, comment reply triage, and scheduled routines? Upgrade to the full **GuardPack Social Content Desk Pack ($39)** or **Complete GuardPack Bundle ($119)**.*
